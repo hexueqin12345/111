@@ -1,0 +1,173 @@
+@import url(reset.css);
+
+.nav {
+    float: left;
+    margin-left: 290px;
+}
+
+.nav li {
+    float: left;
+    width: 117px;
+    text-align: center;
+    line-height: 80px;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+
+.headlogo {
+    font-size: 36px;
+    letter-spacing: 1px;
+    font-family: 华文中宋;
+    color: #ffffff;
+    margin-left: 550px;
+}
+
+.headlogo2 {
+    font-size: 6px;
+    letter-spacing: 1px;
+    font-family: 华文中宋;
+    color: rgb(255, 255, 255);
+    margin-left: 516px;
+}
+
+.line {
+    padding: 0px;
+    margin: 10px 0px;
+    border-style: dotted none none;
+    border-top-color: rgb(211, 211, 211);
+    word-wrap: break-word;
+    word-break: normal;
+    color: rgb(126, 126, 126);
+    font-family: Arial, 微软雅黑;
+    font-size: 13px;
+    line-height: 24px;
+    widows: 1;
+    background-color: rgb(255, 255, 255);
+}
+
+
+.content{
+    width:1200px;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+    margin: 0 auto;
+    padding-top:80px;
+}
+
+
+
+
+.part{
+    height: 500px;
+    background-color: #000000;
+}
+.son1{
+    
+    float: left;
+    border: 1px solid rgb(207, 206, 206);
+    padding: 18px;
+    height: 323px;
+    width: 235px;
+    margin: 10px;
+    object-fit: cover;
+    transition: 0.2s;
+    background-color: rgb(45, 45, 45);
+}
+.son1 img{
+    box-shadow: #000000 8px 8px;
+}
+.son1:hover {
+    transform: scale(1.1);
+}
+.son1 p{
+    text-align: center;
+    font-size: 13px;
+    font-weight: bold;
+}
+.son1 h3{
+    font-size: 10px;
+}
+ 
+
+
+
+
+.searchbtn{
+    margin-bottom: 90px;
+}
+.searchbtn .btn{
+    float: right;
+}
+.searchbtn button{
+    width: 60px;
+    height: 40px;
+    font-weight: bold;
+    background: rgb(22, 119, 157);
+}
+.searchbtn input{
+    width: 260px;
+    height: 30px;
+}
+
+.title{
+    font-size: 16px;
+}
+.text{
+    font-size: 13px;
+    color: rgb(140, 141, 141);
+}
+
+
+
+.foots {
+    height: 100px;
+    background-color: #000000;
+}
+
+.nav2 {
+    margin-left: 100px;
+}
+
+.nav2 li {
+    float: left;
+    width: 180px;
+    text-align: center;
+    line-height: 130px;
+}
+
+.nav2 a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: all 1s linear;
+}
+
+a:hover {
+    color: #4496e2;
+}
+
+.content1 {
+    width: 1200px;
+    height: 100%;
+    margin: 0 auto;
+    background-color: #000000;
+}
+
+.footstext {
+    height: 230px;
+    background-color: #000000;
+    right: 300px;
+}
+
+.footstext h1{
+    margin-left: 550px; 
+}
+.footstext h2{
+    margin-left: 530px; 
+}
+.footstext p {
+    margin-left: 450px;
+}

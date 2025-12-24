@@ -1,0 +1,274 @@
+@import url(reset.css);
+
+
+.nav {
+    float: left;
+    margin-left: 290px;
+}
+
+.nav li {
+    float: left;
+    width: 117px;
+    text-align: center;
+    line-height: 80px;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+
+.headlogo {
+    font-size: 36px;
+    letter-spacing: 1px;
+    font-family: 华文中宋;
+    color: #ffffff;
+    margin-left: 550px;
+}
+
+.headlogo2 {
+    font-size: 6px;
+    letter-spacing: 1px;
+    font-family: 华文中宋;
+    color: rgb(255, 255, 255);
+    margin-left: 516px;
+}
+
+.line {
+    padding: 0px;
+    margin: 10px 0px;
+    border-style: dotted none none;
+    border-top-color: rgb(211, 211, 211);
+    word-wrap: break-word;
+    word-break: normal;
+    color: rgb(126, 126, 126);
+    font-family: Arial, 微软雅黑;
+    font-size: 13px;
+    line-height: 24px;
+    widows: 1;
+    background-color: rgb(255, 255, 255);
+}
+
+.content {
+    width: 1200px;
+    margin: 0 auto;
+    padding-top: 70px;
+}
+
+
+
+
+
+/* <!-- banner --> */
+.banner{
+    margin: 0 auto;
+    height: 700px;
+    width: 1200px;
+}
+
+.mylunbo{
+    margin:0px auto;
+    position: relative;
+    width: 1200px;
+    height: 666px;
+    /*background-color: purple;*/
+    overflow: hidden;
+}
+
+.mylunbo ul{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width:500%;
+}
+.mylunbo ul li img{
+    width: 1200px;
+    height: 666px;
+}
+ul li{
+    float:left;
+    list-style-type: none;
+}
+ol li{
+    list-style-type: none;
+}
+
+.arrow-l,
+.arrow-r {
+    display: none;
+    position: absolute;
+    top: 50%;
+    margin-top: -20px;/*高度40，上移20*/
+    width: 24px;
+    height: 40px;
+    background: rgba(0, 0, 0, .3);
+    text-align: center;
+    line-height: 40px;
+    color: #fff;
+    font-family: 'icomoon';
+    font-size: 18px;
+    z-index: 2;
+}
+.arrow-r {
+    right: 0;
+}
+
+.circle {
+    position: absolute;
+    bottom: 10px;
+    left: 570px;
+}
+.circle li {
+    float: left;
+    width: 21px;
+    height: 21px;
+    /*background-color: #fff;*/
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    margin: 0 3px;
+    border-radius: 50%;
+    /*鼠标经过显示小手*/
+    cursor: pointer;
+}
+
+.current {
+    background-color: #fff;
+}
+
+
+/* 011 */
+
+.text1 {
+    display: inline-block;
+    font-size: 25px;
+    background-color: rgb(255, 255, 255);
+    margin-top: -40px;
+}
+
+.text2 {
+    color: #ffffff;
+    display: inline-block;
+    padding: 0 10px;
+    font-size: 15px;
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+}
+
+.NAV-title {
+    background-color: rgb(0, 0, 0);
+    height: 15px;
+    line-height: 30px;
+    border: 1px solid #ffffff;
+    padding: 0 60px;
+    text-align: center;
+    width: 360px;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+
+
+.part {
+    height: 440px;
+    background-color: #000000;
+}
+
+.son1 {
+    float: left;
+    border: 3px solid rgb(156, 130, 130);
+    padding: 20px;
+    height: 233px;
+    width: 235px;
+    margin: 10px;
+    background-color: rgb(6, 6, 6);
+    object-fit: cover;
+    transition: 0.2s;
+    box-shadow: #808080 5px 5px;
+}
+
+.son1:hover {
+    transform: scale(1.1);
+}
+
+.title {
+    font-size: 16px;
+}
+
+.text {
+    font-size: 13px;
+    color: rgb(140, 141, 141);
+}
+
+
+
+.information {
+    height: 490px;
+    background-color: #000000;
+}
+
+.box3 .imgbox {
+    float: left;
+    width: 400px;
+}
+
+.box3 .text {
+    float: right;
+    width: 500px;
+    margin-right: 100px;
+    line-height: 36px;
+}
+
+
+
+
+.foots {
+    height: 100px;
+    background-color: #000000;
+}
+
+.nav2 {
+    margin-left: 100px;
+}
+
+.nav2 li {
+    float: left;
+    width: 180px;
+    text-align: center;
+    line-height: 130px;
+}
+
+.nav2 a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: all 1s linear;
+}
+
+a:hover {
+    color: #4496e2;
+}
+
+.content1 {
+    width: 1200px;
+    height: 100%;
+    margin: 0 auto;
+    background-color: #000000;
+}
+
+.footstext {
+    height: 230px;
+    background-color: #000000;
+    right: 300px;
+}
+
+.footstext h1{
+    margin-left: 550px; 
+}
+.footstext h2{
+    margin-left: 530px; 
+}
+.footstext p {
+    margin-left: 450px;
+}
+
+.banner1{
+    height: 390px;
+}
